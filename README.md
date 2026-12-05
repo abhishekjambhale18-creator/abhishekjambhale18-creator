@@ -56,14 +56,13 @@ Currently building strong foundations in **Data Analytics, Data Science, and Gen
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishekjambhale18-creator&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekjambhale18-creator&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8&cache_seconds=1800" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-plus.vercel.app/api?username=abhishekjambhale18-creator&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-plus.vercel.app/api/top-langs/?username=abhishekjambhale18-creator&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8&cache_seconds=1800" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=abhishekjambhale18-creator&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=abhishekjambhale18-creator&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
-
 ---
 
 ### 🌱 Currently Learning
