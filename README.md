@@ -20,9 +20,9 @@ Currently building strong foundations in **Data Analytics, Data Science, and Gen
 - Bank Database series in MySQL (Setup → Views)
 - Advanced SQL practice (JOINs, subqueries, views)
 - Power BI – data modeling + full HR Analytics Dashboard
+- Tableau – Airbnb Market Insights Dashboard (India cities)
 - AI-Based Resume Analyser (Flask + MySQL + TF-IDF matching)
 - Transitioning analysis into **Python (Pandas)**
-- Building interactive dashboards with Power BI and Tableau
 
 ---
 
@@ -35,7 +35,7 @@ Currently building strong foundations in **Data Analytics, Data Science, and Gen
 | **Machine Learning** | Scikit-learn (TF-IDF, Cosine Similarity) |
 | **Generative AI** | Prompt Engineering, Generative AI Tools |
 | **Web Development** | HTML, CSS, JavaScript, Flask |
-| **Tools** | Jupyter Notebook, Git, GitHub, MySQL Workbench, Power BI Desktop |
+| **Tools** | Jupyter Notebook, Git, GitHub, MySQL Workbench, Power BI Desktop, Tableau |
 
 ---
 
@@ -47,6 +47,7 @@ Currently building strong foundations in **Data Analytics, Data Science, and Gen
 | [Bank Database MySQL](https://github.com/abhishekjambhale18-creator/Bank-Database-MySQL) | Full bank database series – constraints, DML, SELECT, JOINs, subqueries & views | MySQL |
 | [Practice Tasks MySQL](https://github.com/abhishekjambhale18-creator/Practice-Tasks-MySQL) | SQL practice tasks covering DDL, DML, window functions, JOINs, subqueries & views | MySQL |
 | [Power BI Analytics Labs](https://github.com/abhishekjambhale18-creator/PowerBI-Analytics-Labs) | Power BI labs + complete HR Analytics Dashboard with KPIs, visuals & AI insights | Power BI |
+| [Tableau Airbnb Analytics Labs](https://github.com/abhishekjambhale18-creator/Tableau-Airbnb-Analytics-Labs) | Airbnb Market Insights Dashboard – KPIs, pricing, occupancy & booking trends (India cities) | Tableau |
 | [AI-Based Resume Analyser](https://github.com/abhishekjambhale18-creator/AI-Based-Resume-Analyser) | Resume skill extraction and job matching using TF-IDF + Cosine Similarity | Python, Flask, MySQL |
 | [IPL Analysis Dashboard (2008–2026)](https://github.com/abhishekjambhale18-creator/IPL-Analysis-Dashboard-2008-2026) | IPL match analysis dashboard with team performance, venues & season trends | Excel |
 | [BiteBox Restaurant Website](https://github.com/abhishekjambhale18-creator/BiteBox-Restaurant-Website) | Multi-page restaurant website with cart, search, filter, dark mode & responsive design | HTML, CSS, JS |
@@ -56,8 +57,8 @@ Currently building strong foundations in **Data Analytics, Data Science, and Gen
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-plus.vercel.app/api?username=abhishekjambhale18-creator&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-plus.vercel.app/api/top-langs/?username=abhishekjambhale18-creator&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8&cache_seconds=1800" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhishekjambhale18-creator&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekjambhale18-creator&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8&cache_seconds=1800" alt="Top Languages" />
 </p>
 
 <p align="center">
